@@ -11,3 +11,10 @@ Where:
 * **[encoding]** = the file encoding type (optional).
     
 * **[-r replacements_file]** = a text file with replacements patterns for special characters (optional).
+
+Example:
+
+    java -jar ocrevalUAtion-0.9.2-jar-with-dependencies.jar -gt groundtruth.xml utf8 -ocr ocr.txt utf8 -d output -r replacements.txt
+     
+      
+     
