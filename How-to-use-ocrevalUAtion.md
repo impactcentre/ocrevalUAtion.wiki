@@ -8,6 +8,6 @@ Where:
     
 * **{ocr_file}** = the full path to an OCR result file. Supported formats: Text, PAGE, hOCR, FineReader xml.
     
-* **[encoding]** = the file encoding type (optional)
+* **[encoding]** = the file encoding type (optional).
     
 * **[-r replacements_file]** = a text file with replacements patterns for special characters (optional).
