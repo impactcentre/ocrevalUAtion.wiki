@@ -1,6 +1,6 @@
 Once you have [installed](https://github.com/impactcentre/ocrevalUAtion/wiki/How-to-install-ocrevalUAtion) a version of ocrevaluation.jar, you can run it as follows:
 
-    java -jar ocrevaluation.jar -gt {ground_truth_file} [encoding] -ocr {ocr_file} [encoding] -d {output_directory} [-r equivalences_file] 
+    java -jar ocrevaluation.jar -gt {ground_truth_file} [{encoding}] -ocr {ocr_file} [encoding] -d {output_directory} [-r {equivalences_file}] 
 
 Where:
 
@@ -8,12 +8,11 @@ Where:
     
 * **{ocr_file}** = the full path to an OCR result file. Supported formats: Text, PAGE XML,  FineReader10 XML, hOCR HTML
 
-* **{output_directory} = the folder where the report (HTML format) will be generated.
+* **{output_directory}** = the folder where the report (HTML format) will be generated.
     
-* **[encoding]** = the preceding file encoding type (optional).
+* **{encoding}** = the preceding file encoding type (optional).
     
-* **[-r quivalences_file]** = a text file  (two sequences of hexadecimal code points separated by commas per line) containing equivalences between Unicode characters (optional).
-
+* **{equivalences_file}** = an optional text file describing equivalences between Unicode characters (two sequences, separated by a comma, of hexadecimal code points per line) .
 Example:
 
     java -jar ocrevaluation.jar -gt groundtruth.xml -ocr ocr.txt utf8 -d output -r equivalences.csv
