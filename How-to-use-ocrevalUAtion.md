@@ -12,10 +12,8 @@ Where:
     
 * **{encoding}** = the preceding file encoding type (optional).
     
-* **{equivalences_file}** = an optional text file describing equivalences between Unicode characters (two sequences, separated by a comma, of hexadecimal code points per line) .
+* **{equivalences_file}** = an optional text file describing equivalences between Unicode characters (two sequences, separated by a comma, of hexadecimal code points per line).
+
 Example:
 
     java -cp ocrevaluation.jar eu.digitisation.Main -gt groundtruth.xml -ocr ocr.txt utf8 -d output -r equivalences.csv
-     
-      
-     
